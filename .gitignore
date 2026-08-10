@@ -1,0 +1,22 @@
+node_modules/
+dist/
+dist-electron/
+release/
+backend/dist/
+backend/node_modules/
+# Local account table written by AUTH_DATA_DIR. Real email addresses and
+# password hashes — never in the repo.
+backend/data/
+*.local
+.env
+.env.*
+!.env.example
+# Tracked deliberately: it holds only the public Railway URLs, and without it a
+# packaged build silently falls back to demo mode. Never put a key in it —
+# anything here is compiled into the shipped renderer bundle.
+!.env.production
+.DS_Store
+coverage/
+*.tsbuildinfo
+.qa/
+.vercel

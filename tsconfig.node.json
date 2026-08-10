@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "composite": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": { "@shared/*": ["./shared/*"] }
+  },
+  "include": ["electron", "shared", "vite.config.ts", "vitest.config.ts", "tailwind.config.ts"]
+}

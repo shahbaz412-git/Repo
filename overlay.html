@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Slacker AI — Assist</title>
+    <style>
+      /* The overlay window is transparent; the document must not paint a
+         background or the rounded glass corners get a black box behind them. */
+      html,
+      body,
+      #overlay-root {
+        background: transparent !important;
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="overlay-root"></div>
+    <script type="module" src="/src/overlay.tsx"></script>
+  </body>
+</html>

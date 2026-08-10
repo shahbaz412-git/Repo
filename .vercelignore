@@ -1,0 +1,10 @@
+# Vercel hosts the marketing site only. Everything below is either a local
+# build artefact or belongs to the desktop app, and `release/` alone is 491MB
+# of packaged DMG — well past Vercel's 100MB per-file limit.
+release/
+dist/
+dist-electron/
+.qa/
+electron/
+scripts/
+*.tsbuildinfo
